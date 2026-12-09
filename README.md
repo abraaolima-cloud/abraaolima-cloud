@@ -124,4 +124,11 @@ extração e análise de dados com SQL, indicadores, treinamento de usuários e 
 - **MBA em Gestão de Projetos e Metodologias Ágeis** · PUC-RS
 - **Informática para Negócios** · FATEC
 
+## 🐍 Minhas contribuições
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abraaolima-cloud/abraaolima-cloud/output/github-snake-dark.svg"/>
+  <img alt="Cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/abraaolima-cloud/abraaolima-cloud/output/github-snake.svg"/>
+</picture>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E90FF,100:0f2027&height=100&section=footer" width="100%"/>
