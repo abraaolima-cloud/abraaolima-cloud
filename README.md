@@ -66,6 +66,7 @@ Análise de dados da aviação brasileira feita na imersão de Engenharia de Dad
 
 - 🚨 [Crimes em São Paulo 2025](https://github.com/abraaolima-cloud/Projeto_criminis): 1,16 milhão de registros da SSP-SP analisados com Python
 - 💳 [Risco de Crédito](https://github.com/abraaolima-cloud/Projeto_Credit_Risk): classificação de risco de crédito (estudo com Databricks)
+- 📈 [Power BI · SENAI](https://github.com/abraaolima-cloud/Estudo_PowerBI_SENAI): 6 relatórios, incluindo manutenção preditiva com Python
 - 📊 [Estudo Power BI](https://github.com/abraaolima-cloud/Estudo_Power_BI): funções DAX por categoria
 - 🗄️ [Estudo SQL Server DBA](https://github.com/abraaolima-cloud/Estudo_SQL_DBA): scripts do curso de DBA
 - 🧩 [Estudo Machine Learning](https://github.com/abraaolima-cloud/Estudo_Machine_Learning) · ☁️ [Estudo Azure](https://github.com/abraaolima-cloud/Estudo_Azure)
