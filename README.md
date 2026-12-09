@@ -12,15 +12,13 @@
 
 ---
 
-```python
-class AbraaoLima:
-    cargo      = "Analista de Software · Dados, Integrações e IA"
-    experiencia = "Tecnologia desde 2022: implantação de sistemas, ERPs, APIs, dados"
-    no_dia_a_dia = ["SQL Server", "Python", "Power BI", "Claude Code", "Codex"]
-    construindo  = "J.A.R.V.I.S., meu assistente local com agentes de IA"
-    estudando    = ["Ciência de Dados (pós)", "Databricks", "Machine Learning"]
-    lema         = "Se é manual e repetitivo, dá para automatizar."
-```
+## 👨‍💻 Sobre mim
+
+- 💼 Analista de Software com experiência em tecnologia desde 2022: implantação de sistemas, integração com ERPs, APIs e dados.
+- 🤖 Hoje construo **agentes de IA** com **Claude Code** e **Codex**, como o meu assistente pessoal [J.A.R.V.I.S.](https://github.com/abraaolima-cloud/segundo-cerebro-jarvis).
+- 📊 No dia a dia: **SQL Server, Python e Power BI**.
+- 📚 Estudando: Ciência de Dados (pós), Databricks e Machine Learning.
+- ⚡ Se é manual e repetitivo, dá para automatizar.
 
 ## 🚀 Projetos em destaque
 
@@ -103,7 +101,11 @@ Análise de dados da aviação brasileira feita na imersão de Engenharia de Dad
 
 **Gestão**
 
-`Scrum` · `Kanban` · `Jira` · `Lean Six Sigma` · `KPIs`
+<img src="https://img.shields.io/badge/Scrum-6DB33F?style=for-the-badge&logo=scrumalliance&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kanban-0079BF?style=for-the-badge&logo=trello&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
+<img src="https://img.shields.io/badge/Lean%20Six%20Sigma-5C2D91?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/KPIs-00897B?style=for-the-badge"/>
 
 </div>
 
@@ -121,14 +123,5 @@ extração e análise de dados com SQL, indicadores, treinamento de usuários e 
 - **Pós-graduação em Ciência de Dados** · Descomplica
 - **MBA em Gestão de Projetos e Metodologias Ágeis** · PUC-RS
 - **Informática para Negócios** · FATEC
-
-## 📈 GitHub
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=abraaolima-cloud&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&locale=pt-br"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abraaolima-cloud&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br"/>
-
-</div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E90FF,100:0f2027&height=100&section=footer" width="100%"/>
