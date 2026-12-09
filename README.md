@@ -70,10 +70,10 @@ Case técnico de Analista de Dados: consolidei 6 planilhas com versões conflita
 </td>
 <td width="50%" valign="top">
 
-### 📈 [Power BI · SENAI](https://github.com/abraaolima-cloud/Estudo_PowerBI_SENAI)
-6 relatórios do curso de Power BI, de vendas a **manutenção preditiva** com modelo de Machine Learning em Python.
+### 💳 [Risco de Crédito](https://github.com/abraaolima-cloud/Projeto_Credit_Risk)
+Pipeline completo no Databricks: arquitetura **Medalhão** (Bronze, Silver, Gold), treino e avaliação de modelos, **MLflow** e app de predição em Streamlit.
 
-`Power BI` `DAX` `Power Query` `Python`
+`Databricks` `Python` `Machine Learning` `MLflow`
 
 </td>
 </tr>
@@ -83,7 +83,7 @@ Case técnico de Analista de Dados: consolidei 6 planilhas com versões conflita
 <summary><b>Mais repositórios</b></summary>
 
 - 🚨 [Crimes em São Paulo 2025](https://github.com/abraaolima-cloud/Projeto_criminis): 1,16 milhão de registros da SSP-SP analisados com Python
-- 💳 [Risco de Crédito](https://github.com/abraaolima-cloud/Projeto_Credit_Risk): classificação de risco de crédito (estudo com Databricks)
+- 📈 [Power BI · SENAI](https://github.com/abraaolima-cloud/Estudo_PowerBI_SENAI): 6 relatórios, incluindo manutenção preditiva com Python
 - 📊 [Estudo Power BI](https://github.com/abraaolima-cloud/Estudo_Power_BI): funções DAX por categoria
 - 🗄️ [Estudo SQL Server DBA](https://github.com/abraaolima-cloud/Estudo_SQL_DBA): scripts do curso de DBA
 - 🧩 [Estudo Machine Learning](https://github.com/abraaolima-cloud/Estudo_Machine_Learning) · ☁️ [Estudo Azure](https://github.com/abraaolima-cloud/Estudo_Azure)
