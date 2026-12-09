@@ -1,300 +1,134 @@
 <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=1E90FF&center=true&vCenter=true&width=750&lines=Ol%C3%A1%2C+eu+sou+Abra%C3%A3o+Lima+%F0%9F%91%8B;Software+%7C+Data+%7C+AI+%7C+Automation" alt="Typing SVG">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:1E90FF&height=170&section=header&text=Abra%C3%A3o%20Lima&fontSize=46&fontColor=ffffff&animation=fadeIn&desc=Dados%20%C2%B7%20IA%20%C2%B7%20Automa%C3%A7%C3%A3o&descAlignY=72&descSize=18" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=1E90FF&center=true&vCenter=true&width=700&lines=Construo+agentes+de+IA+com+Claude+Code+e+Codex;Transformo+processo+manual+em+automa%C3%A7%C3%A3o;SQL+%C2%B7+Python+%C2%B7+Power+BI+%C2%B7+Integra%C3%A7%C3%B5es" alt="Typing SVG"/>
+
+<a href="https://www.linkedin.com/in/abraao-lima/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:abraaojose.100@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/Aberto%20a%20oportunidades-2EA043?style=for-the-badge"/>
 
 </div>
-<br>
-
-<img src="https://img.shields.io/badge/Software%20Engineering-1E90FF?style=for-the-badge">
-<img src="https://img.shields.io/badge/Data%20Analytics-20B2AA?style=for-the-badge">
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-8A2BE2?style=for-the-badge">
-<img src="https://img.shields.io/badge/Automation-FF8C00?style=for-the-badge">
-
 
 ---
 
-# 👨‍💻 Sobre mim
-
-Sou **Analista de Software Pleno**, com experiência em tecnologia desde 2022 e atuação na **Toledo do Brasil**.
-
-Minha carreira começou com foco em **sistemas corporativos, implantação, requisitos e suporte**, mas evoluiu para uma atuação que combina:
-
-**Software + Dados + Automação + Inteligência Artificial + Projetos.**
-
-Gosto principalmente de pegar um problema que hoje é resolvido manualmente e transformá-lo em uma solução mais **rápida, organizada e automatizada**.
-
-Tenho experiência prática com **SQL Server, Python, Pandas, Excel, Power BI, APIs, Web Services, Streamlit, Git, Jira e metodologias ágeis**.
-
-Atualmente, meu foco de desenvolvimento está cada vez mais direcionado para **Data Analytics, Data Science, Inteligência Artificial e automação de processos**.
-
----
-
-## 🧠 O que eu faço
-
-```text
-┌─────────────────────────────────────────────────────────────┐
-│                                                             │
-│   🗄️ DADOS             🐍 PYTHON            🤖 IA         //
-│   SQL Server            Pandas               LLMs           │
-│   SQL                   Automação            Ollama         │
-│   Excel                 APIs                 IA Local       │
-│   Power BI              Web Scraping         Document AI    │
-│                                                             │
-│   💻 SOFTWARE           ⚙️ AUTOMAÇÃO        🚀 PROJETOS   //
-│   Sistemas              Playwright           Scrum          │
-│   REST APIs              Power Platform       Kanban        │
-│   Streamlit             Integrações          Jira           │
-│   React                  Processos            KPIs          │
-│                                                             │
-└─────────────────────────────────────────────────────────────┘
+```python
+class AbraaoLima:
+    cargo      = "Analista de Software · Dados, Integrações e IA"
+    experiencia = "Tecnologia desde 2022: implantação de sistemas, ERPs, APIs, dados"
+    no_dia_a_dia = ["SQL Server", "Python", "Power BI", "Claude Code", "Codex"]
+    construindo  = "J.A.R.V.I.S., meu assistente local com agentes de IA"
+    estudando    = ["Ciência de Dados (pós)", "Databricks", "Machine Learning"]
+    lema         = "Se é manual e repetitivo, dá para automatizar."
 ```
 
----
+## 🚀 Projetos em destaque
 
-# 💼 Experiência
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 🏢 Toledo do Brasil
+### 🧠 [Segundo Cérebro + J.A.R.V.I.S.](https://github.com/abraaolima-cloud/segundo-cerebro-jarvis)
+Assistente pessoal local que conversa por texto e voz usando **Claude Code** e **Codex**, com roteador que economiza tokens, conector **MCP**, permissões e trava de envio.
 
-**Analista de Software Pleno**
-`2026 — atualmente`
+`Python` `Claude Code` `Codex` `MCP` `Playwright`
 
-**Analista de Software**
-`2022 — 2026`
+</td>
+<td width="50%" valign="top">
 
-Atuação em projetos de tecnologia envolvendo:
+### 🤖 [Analisador Inteligente de Propostas](https://github.com/abraaolima-cloud/Projeto_IA_Leitura_PDF)
+Lê propostas comerciais em PDF com **IA local** e extrai as informações importantes automaticamente.
 
-* Implantação e evolução de sistemas corporativos;
-* Análise de requisitos e processos;
-* Integração entre sistemas e ERPs;
-* APIs e Web Services;
-* Treinamento e suporte a usuários;
-* Documentação de soluções;
-* Extração e análise de dados;
-* Indicadores e KPIs;
-* Planejamento e acompanhamento de projetos;
-* Gestão de backlog e priorização;
-* Acompanhamento de entregas e riscos;
-* Comunicação entre negócio, TI e stakeholders.
+`Python` `Ollama` `Streamlit` `LLM`
 
-Nos projetos, utilizo **Scrum, Kanban e Jira** para organização e acompanhamento das atividades.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
----
+### 👁️ [Detector de Sonolência](https://github.com/abraaolima-cloud/Projeto_Sono)
+Visão computacional que detecta olhos fechados pela webcam e dispara um alerta.
 
-# 📊 Data
+`Python` `OpenCV` `MediaPipe`
 
-Uma das áreas que mais venho desenvolvendo é a utilização de dados para resolver problemas reais.
+</td>
+<td width="50%" valign="top">
 
-### SQL
+### ✈️ [Engenharia de Dados — ANAC](https://github.com/abraaolima-cloud/Estudo_Engenharia_De_Dados_Databricks)
+Análise de dados da aviação brasileira feita na imersão de Engenharia de Dados.
 
-Experiência prática com **SQL Server**, trabalhando com:
+`Databricks` `Python` `SQL`
 
-`SELECT` · `JOIN` · `CTE` · `Subqueries` · `Aggregations` · `Views` · `Data Validation`
+</td>
+</tr>
+</table>
 
-### Python
+<details>
+<summary><b>Mais repositórios</b></summary>
 
-Uso Python principalmente para:
+- 💳 [Risco de Crédito](https://github.com/abraaolima-cloud/Projeto_Credit_Risk): classificação de risco de crédito (estudo com Databricks)
+- 📊 [Estudo Power BI](https://github.com/abraaolima-cloud/Estudo_Power_BI): funções DAX por categoria
+- 🗄️ [Estudo SQL Server DBA](https://github.com/abraaolima-cloud/Estudo_SQL_DBA): scripts do curso de DBA
+- 🧩 [Estudo Machine Learning](https://github.com/abraaolima-cloud/Estudo_Machine_Learning) · ☁️ [Estudo Azure](https://github.com/abraaolima-cloud/Estudo_Azure)
 
-* Manipulação de dados;
-* Limpeza e transformação;
-* Automação;
-* Web scraping;
-* Integrações;
-* Processamento de documentos;
-* Desenvolvimento de aplicações.
+</details>
 
-Principais bibliotecas:
-
-`Pandas` · `NumPy` · `OpenCV` · `MediaPipe` · `PyMuPDF` · `pdfplumber` · `BeautifulSoup` · `Playwright`
-
-### Business Intelligence
-
-`Power BI` · `Excel` · `Power Query` · `KPIs` · `Dashboards`
-
----
-
-# 🤖 Artificial Intelligence
-
-Tenho explorado **IA aplicada a problemas reais**, principalmente utilizando Python e modelos de linguagem.
-
-Atualmente estudo e desenvolvo soluções envolvendo:
-
-* LLMs;
-* IA local;
-* Ollama;
-* Processamento de documentos;
-* Extração de informações;
-* Automação utilizando IA;
-* Integração de modelos com aplicações Python;
-* Engenharia de prompts;
-* Aplicações de IA para processos empresariais.
-
-### 🔥 Projeto em destaque
-
-**Analisador Inteligente de Propostas**
-
-Uma aplicação que utiliza **IA local para analisar documentos comerciais em PDF**, buscando localizar e extrair informações importantes de forma automatizada.
-
-`Python` `Streamlit` `Ollama` `PDF` `LLM`
-
----
-
-# 🚀 Projetos
-
-| Projeto                                    | Tecnologias                                  | Objetivo                                  |
-| ------------------------------------------ | -------------------------------------------- | ----------------------------------------- |
-| 🤖 **[Analisador Inteligente de Propostas](https://github.com/abraaolima-cloud/Projeto_IA_Leitura_PDF)** | Python · Ollama · Streamlit · PDF            | Análise automatizada de propostas         |
-| 👁️ **[Detector de Fadiga](https://github.com/abraaolima-cloud/Projeto_Sono)** | Python · OpenCV · MediaPipe · Pygame         | Detecção de olhos fechados e alerta       |
-| 📄 **Conversor de Documentos**             | Python · PySide6 · PyMuPDF · pdf2docx        | Conversão e processamento de documentos   |
-| 🔗 **Integrações**                         | Python · SQL · REST API                      | Comunicação entre sistemas                |
-| 📊 **Data Projects**                       | Python · SQL · Power BI                      | Análise e visualização de dados           |
-| 💳 **[Risco de Crédito](https://github.com/abraaolima-cloud/Projeto_Credit_Risk)** | Python · Machine Learning · Databricks | Classificação de risco de crédito |
-| ✈️ **[Engenharia de Dados — ANAC](https://github.com/abraaolima-cloud/Estudo_Engenharia_De_Dados_Databricks)** | Databricks · Python · SQL | Análise de dados da aviação brasileira |
-
-> 🚧 **Mais projetos estão sendo desenvolvidos e publicados aqui.**
-
----
-
-# 🛠️ Tech Stack
+## 🛠️ Stack
 
 <div align="center">
 
-### Languages
+**No dia a dia**
 
-<img src="https://skillicons.dev/icons?i=python,javascript,html,css" />
+<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/APIs%20REST-005571?style=for-the-badge&logo=fastapi&logoColor=white"/>
 
-### Data
+**IA e automação**
 
-<img src="https://skillicons.dev/icons?i=python,mysql" />
+<img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white"/>
+<img src="https://img.shields.io/badge/Codex%20%2F%20ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=anthropic&logoColor=white"/>
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white"/>
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
 
-<br><br>
+**Estudando**
 
-<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white">
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white">
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white">
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black">
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white">
+<img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white"/>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
 
-### AI & Automation
+**Gestão**
 
-<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white">
-<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white">
-<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white">
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white">
-
-### Development
-
-<img src="https://skillicons.dev/icons?i=git,github,react,vscode" />
+`Scrum` · `Kanban` · `Jira` · `Lean Six Sigma` · `KPIs`
 
 </div>
 
----
+## 💼 Experiência
 
-# 📋 Project Management
+**Toledo do Brasil**
+- Analista de Software Pleno · `2026 — nov/2026`
+- Analista de Software · `2022 — 2026`
 
-Além do desenvolvimento técnico, atuo com **gestão e acompanhamento de projetos de tecnologia**.
+Implantação e evolução de sistemas corporativos, integração com ERPs via APIs e Web Services, análise de requisitos,
+extração e análise de dados com SQL, indicadores, treinamento de usuários e acompanhamento de projetos com Scrum, Kanban e Jira.
 
-```text
-Planejamento
-     ↓
-Requisitos
-     ↓
-Backlog
-     ↓
-Priorização
-     ↓
-Execução
-     ↓
-KPIs
-     ↓
-Entrega
-     ↓
-Melhoria contínua
-```
+## 🎓 Formação
 
-### Ferramentas & metodologias
+- **Pós-graduação em Ciência de Dados** · Descomplica
+- **MBA em Gestão de Projetos e Metodologias Ágeis** · PUC-RS
+- **Informática para Negócios** · FATEC
 
-`Scrum` · `Kanban` · `Jira` · `Lean Six Sigma` · `DMAIC` · `KPIs`
-
----
-
-# 🎓 Formação
-
-### 🎓 Informática para Negócios
-
-**FATEC**
-
-Formação voltada para tecnologia aplicada aos negócios, sistemas e processos.
-
-### 🎓 MBA — Gestão de Projetos e Metodologias Ágeis
-
-**PUC-RS**
-
-Foco em gestão de projetos, metodologias ágeis, processos, riscos e melhoria contínua.
-
-### 🎓 PÓS - GRADUAÇÃO — Ciência de Dados
-
-**Descomplica**
-
-Formação com foco em Ciência de Dados e Inteligência Artificial, explorando Python, Pandas, NumPy, Scikit-learn, Matplotlib e Seaborn, além de conceitos de Machine Learning, estatística, análise e visualização de dados. Desenvolvimento de soluções orientadas a dados, desde o tratamento e exploração das informações até a aplicação de modelos e técnicas de IA para identificação de padrões, geração de insights e apoio à tomada de decisão.
-
-### 📚 Estudos complementares
-
-`Data Science` · `Python` · `SQL` · `Power BI` · `Excel` · `IA` · `Automação` · `Lean Six Sigma` · `Scrum`
-
----
-
-# 📈 Minha evolução
-
-```text
-                SOFTWARE
-                    │
-                    ▼
-          SISTEMAS CORPORATIVOS
-                    │
-                    ▼
-               SQL / DADOS
-                    │
-                    ▼
-          PYTHON / AUTOMAÇÃO
-                    │
-                    ▼
-            POWER BI / KPIs
-                    │
-                    ▼
-        INTELIGÊNCIA ARTIFICIAL
-                    │
-                    ▼
-          DATA + AI + SOFTWARE
-```
-
-Meu objetivo é construir soluções que conectem essas áreas para **resolver problemas reais de negócio**.
-
----
-
-# 🌎 Onde me encontrar
+## 📈 GitHub
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/abraao-lima/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
-
-<a href="https://github.com/abraaolima-cloud">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-</a>
-
-<a href="mailto:abraaojose.100@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=abraaolima-cloud&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&locale=pt-br"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abraaolima-cloud&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br"/>
 
 </div>
 
----
-
-<div align="center">
-
-### ⚡ Build. Automate. Analyze. Improve.
-
-**Obrigado por visitar meu perfil! 🚀**
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E90FF,100:0f2027&height=100&section=footer" width="100%"/>
